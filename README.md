@@ -8,12 +8,12 @@ The app uses a **Priority Queue** to automatically sort tasks, includes reminder
 
 ---
 
-## 🎯 Objective
+##  Objective
 To develop a **smart task scheduling system** that improves productivity by prioritizing tasks according to urgency and providing timely reminders.
 
 ---
 
-## ⚙️ Tools & Technologies Used
+##  Tools & Technologies Used
 - **Programming Language:** Java (JDK 21)  
 - **Framework:** JavaFX (for GUI)  
 - **Library:** Gson (for JSON handling)  
@@ -48,14 +48,14 @@ User interface built with JavaFX that allows:
 
 # 2.collegeAdmission system Databse
 
-# 🎓 College Admission Management System
+#  College Admission Management System
 
 A **Java + MySQL** console-based project that automates the college admission process.  
 It helps manage student registrations, course information, and applications efficiently using JDBC connectivity.
 
 ---
 
-## 📘 Project Overview
+##  Project Overview
 
 **Objective:**  
 To create a College Admission Management System that allows students to register, apply for courses, and lets the admin manage applications and view records.
@@ -70,11 +70,11 @@ To create a College Admission Management System that allows students to register
 
 ---
 
-## 🧩 Technologies Used
+##  Technologies Used
 
 | Category | Tools / Technologies |
 |-----------|----------------------|
-| Language | Java (JDK 21) |
+| Language | Java (JDK 24) |
 | Database | MySQL |
 | Connectivity | JDBC |
 | IDE | Eclipse / IntelliJ IDEA |
@@ -115,7 +115,7 @@ It manages users, questions, and results using a **MySQL database**, and provide
 <img width="1007" height="664" alt="Screenshot 2025-10-27 162323" src="https://github.com/user-attachments/assets/571f90fe-f8e1-4c07-a530-d6f3a5ba0035" />
 # login page
 <img width="417" height="257" alt="Screenshot 2025-10-27 165059" src="https://github.com/user-attachments/assets/98c4366e-02a6-40c2-8f09-0d34cc54f58a" />
-#after login
+# After login
 <img width="598" height="416" alt="Screenshot 2025-10-27 165158" src="https://github.com/user-attachments/assets/4ab9f5aa-ad4e-4047-9f4b-6955f44d3115" />
 <img width="606" height="396" alt="Screenshot 2025-10-27 165220" src="https://github.com/user-attachments/assets/4ce91f91-6412-4a24-b8bf-b0eb323e291e" />
 <img width="421" height="248" alt="Screenshot 2025-10-27 165230" src="https://github.com/user-attachments/assets/5c63c123-56c6-4095-a06e-15ed2326e811" />
